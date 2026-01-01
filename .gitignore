@@ -1,0 +1,5 @@
+*.onnx
+*.onnx.data
+*.zip
+.venv/
+.ipynb_checkpoints/
