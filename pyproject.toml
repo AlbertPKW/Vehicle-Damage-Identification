@@ -1,0 +1,21 @@
+[project]
+name = "vehicle-damage-identification"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "keras-image-helper==0.0.2",
+    "onnxruntime>=1.23.2",
+]
+
+[dependency-groups]
+dev = [
+    "requests>=2.32.5",
+]
+
+[tool.uv.workspace]
+members = [
+    "kubernetes/kubernetes",
+    "kubernetes",
+]
