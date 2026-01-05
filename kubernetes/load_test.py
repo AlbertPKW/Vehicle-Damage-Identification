@@ -23,8 +23,8 @@ print("Starting load test...")
 print("Watch HPA with: kubectl get hpa -w")
 print("Watch pods with: kubectl get pods -w")
 
-num_requests = 2
-concurrent_workers = 2
+num_requests = 10
+concurrent_workers = 5
 
 
 print(f"Sending {num_requests} requests with {concurrent_workers} concurrent workers")
